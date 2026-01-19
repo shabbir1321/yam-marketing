@@ -1,0 +1,70 @@
+.products {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.products h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.products-sub {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+/* FILTER BUTTONS */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.filter-buttons button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.filter-buttons .active {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* PRODUCTS GRID (KEY FIX) */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  justify-items: center;   /* centers single item */
+}
+
+/* WHATSAPP BUTTON */
+.enquire-btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: #ffffff;
+  color: #000000;
+  border-radius: 18px;
+  text-decoration: none;
+  font-size: 13px;
+
+  /* ANIMATION */
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.enquire-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
